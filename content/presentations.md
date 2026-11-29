@@ -8,6 +8,13 @@ draft: false
 ## 国内学会
 
 <div class="presentation-item">
+    <div class="presentation-title">シシャモの急性・慢性高水温耐性に関するゲノムワイド関連解析</div>
+    <div class="presentation-authors">吉澤史織（日大院生物資源）、山田麗美（日大生物資源）、長谷川竜也（道栽水試）、岡田のぞみ（道中央水試）、<strong><u>牧口祐也</u></strong>（日大院生物資源）、澤山英太郎（日大院生物資源・日大生物資源）</div>
+    <div class="presentation-conference">日本水産増殖学会第24回大会（<a href="https://www.agr.kyushu-u.ac.jp/abric/wp-content/uploads/2026/11/JSAS2026%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%A0_13.pdf#page=10">P-16</a>）、九州大学 西新プラザ（福岡市）、令和8年11月27日</div>
+    <div class="presentation-type">ポスター発表</div>
+</div>
+
+<div class="presentation-item">
     <div class="presentation-title">水中マイクを用いたサケの求愛行動の振動分析</div>
     <div class="presentation-authors">亀川大和（日大生物資源）、手嶋優風（JAMSTEC）、阿部貴晃（日大生物資源）、市村政樹（標津サーモン科学館）、<strong><u>牧口祐也</u></strong>（日大生物資源）</div>
     <div class="presentation-conference">日本水産学会春季大会、令和8年3月26-29日</div>
