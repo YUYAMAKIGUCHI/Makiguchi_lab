@@ -1,0 +1,8 @@
+{{- $entries := .Inner | strings.TrimSpace -}}
+{{- $count := len (findRE `<div class="presentation-item"(?: |>)` $entries) -}}
+<details class="presentation-year" id="{{ .Get "id" }}"{{ if eq (.Get "open") "true" }} open{{ end }}>
+  <summary><span>{{ .Get "year" }}年</span><span class="presentation-year-count">{{ $count }}件</span></summary>
+  <div class="presentation-year-entries">
+{{ $entries | safeHTML }}
+  </div>
+</details>

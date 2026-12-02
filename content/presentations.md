@@ -4,9 +4,35 @@ date: 2025-01-03
 draft: false
 ---
 
+<style>
+.presentation-section-links { display: flex; flex-wrap: wrap; gap: .5rem; margin: 0 0 1rem; }
+.presentation-section-links a { padding: .35rem .8rem; border: 1px solid #c6bba8; border-radius: 999px; }
+.presentation-year { margin: 0 0 .65rem; border: 1px solid #d8cbb7; border-radius: .65rem; scroll-margin-top: 7rem; }
+.presentation-year > summary { padding: .65rem .9rem; color: #243c32; background: #faf8f4; border-radius: inherit; cursor: pointer; font-weight: 700; }
+.presentation-year[open] > summary { background: #f0f4ee; border-radius: .65rem .65rem 0 0; }
+.presentation-year > summary:focus-visible { outline: 2px solid #285749; outline-offset: 2px; }
+.presentation-year-count { margin-inline-start: .75rem; color: #4b594f; font-size: .85em; font-weight: 500; }
+.presentation-year-entries { padding: .65rem .8rem; overflow-wrap: anywhere; }
+.presentation-year-entries .presentation-item { margin-bottom: .65rem; padding: .9rem 1.1rem; scroll-margin-top: 7rem; }
+.presentation-year-entries .presentation-item:last-child { margin-bottom: 0; }
+.presentation-year-entries .presentation-item:hover { transform: none; }
+.article-content h2[id="国内学会"], .article-content h2[id="国際学会"] { scroll-margin-top: 7rem; }
+@media (max-width: 600px) {
+  .presentation-year-entries { padding: .45rem; }
+  .presentation-year-entries .presentation-item { padding: .75rem .8rem .75rem 1rem; }
+}
+</style>
+
+<nav class="presentation-section-links" aria-label="学会発表の区分">
+  <a href="#国内学会">国内学会</a>
+  <a href="#国際学会">国際学会</a>
+</nav>
+
+<p>年を選ぶと、その年の発表一覧が開きます。</p>
 
 ## 国内学会
 
+{{< presentation-year year="2026" id="2026年" open="true" >}}
 <div class="presentation-item" id="salmon-science-2026">
     <div class="presentation-title">シロザケ雌の加速度記録から雄の求愛と体サイズを推定する</div>
     <div class="presentation-authors">発表者：<strong><u>牧口祐也</u></strong>（日本大学生物資源科学部）</div>
@@ -48,7 +74,9 @@ draft: false
     <div class="presentation-conference">日本水産学会春季大会、令和8年3月26-29日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
+{{< presentation-year year="2025" id="2025年" open="true" >}}
 <div class="presentation-item">
     <div class="presentation-title">サケの求愛行動分析：産卵前変化における「接近距離」の重要性</div>
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong>（日本大学）</div>
@@ -69,7 +97,9 @@ draft: false
     <div class="presentation-conference">日本水産学会春季大会、北里大学相模原キャンパス、令和7年3月26-29日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
+{{< presentation-year year="2023" id="2023年" >}}
 <div class="presentation-item">
     <div class="presentation-title">ホタテガイは群れて身を守る?～二枚貝の集団形成による捕食回避機構</div>
     <div class="presentation-authors">三好晃治（中央水試）、山﨑 千登勢（網走水試）、富山 嶺（中央水試）、<strong><u>牧口祐也</u></strong></div>
@@ -83,7 +113,9 @@ draft: false
     <div class="presentation-conference">道総研セミナー、北海道総合研究機構栽培水産試験場、令和5年7月26日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
+{{< presentation-year year="2022" id="2022年" >}}
 <div class="presentation-item">
     <div class="presentation-title">半天然⿂のサクラマス幼⿂は養殖⿂に⽐べて代謝率が⾼い</div>
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong>、河内潤、⽯井優希、⼋⽊澤優、佐藤正⼈</div>
@@ -111,7 +143,9 @@ draft: false
     <div class="presentation-conference">令和2年度日本水産学会春季大会、東京海洋大学、令和4年3月25日- 3月29日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
+{{< presentation-year year="2021" id="2021年" >}}
 <div class="presentation-item">
     <div class="presentation-title">産卵が近づくと消極的になるシロザケの求愛行動(サケ科学奨励賞受賞)</div>
     <div class="presentation-authors">関恭佑、<strong><u>牧口祐也</u></strong></div>
@@ -125,7 +159,9 @@ draft: false
     <div class="presentation-conference">令和3年度日本水産学会水産学若手の会イベント「オンライン」ナイトポスターセッション、令和3年9月</div>
     <div class="presentation-type">ポスター発表</div>
 </div>
+{{< /presentation-year >}}
 
+{{< presentation-year year="2020" id="2020年" >}}
 <div class="presentation-item">
     <div class="presentation-title">サクラマスの雌が複数雄の精子から享受する利益の検証</div>
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong>、小島隆人</div>
@@ -139,7 +175,9 @@ draft: false
     <div class="presentation-conference">令和2年度日本水産学会春季大会、東京海洋大学、令和2年3月26日- 3月30日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
+{{< presentation-year year="2019" id="2019年" >}}
 <div class="presentation-item">
     <div class="presentation-title">サクラマスの老魚と若魚における精子運動性能</div>
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong>、泊健太、小島隆人</div>
@@ -160,7 +198,9 @@ draft: false
     <div class="presentation-conference">平成30年度日本水産学会春季大会、東京海洋大学、平成31年3月26日- 3月29日</div>
     <div class="presentation-type">ポスター発表</div>
 </div>
+{{< /presentation-year >}}
 
+{{< presentation-year year="2018" id="2018年" >}}
 <div class="presentation-item">
     <div class="presentation-title">シシャモの臨界遊泳速度</div>
     <div class="presentation-authors">新居久也、<strong><u>牧口祐也</u></strong>、宮川椋、上田宏</div>
@@ -216,7 +256,9 @@ draft: false
     <div class="presentation-conference">平成29年度日本水産学会春季大会、東京海洋大学、平成30年3月26-30日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
+{{< presentation-year year="2017" id="2017年" >}}
 <div class="presentation-item">
     <div class="presentation-title">サクラマスの雌が乱婚から享受する利益の検証</div>
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong></div>
@@ -239,13 +281,6 @@ draft: false
 </div>
 
 <div class="presentation-item">
-    <div class="presentation-title">遡上時期の異なるサケ集団間での至適水温範囲の違い</div>
-    <div class="presentation-authors">阿部貴晃、北川貴士、<strong><u>牧口祐也</u></strong>、佐藤克文</div>
-    <div class="presentation-conference">平成28年度日本生態学会、平成28年5月</div>
-    <div class="presentation-type">ポスター発表（ポスター賞受賞）</div>
-</div>
-
-<div class="presentation-item">
     <div class="presentation-title">動画上で漁具周辺に出現する魚を抽出するための画素による抽出の試み</div>
     <div class="presentation-authors">沖山祐大、小島隆人、<strong><u>牧口祐也</u></strong></div>
     <div class="presentation-conference">平成28年度日本水産学会春季大会、東京海洋大学、平成29年3月26-30日</div>
@@ -264,6 +299,15 @@ draft: false
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong></div>
     <div class="presentation-conference">第28回魚類生態研究会、長崎大学水産学部、平成29年2月11-12日</div>
     <div class="presentation-type">ポスター発表</div>
+</div>
+{{< /presentation-year >}}
+
+{{< presentation-year year="2016" id="2016年" >}}
+<div class="presentation-item">
+    <div class="presentation-title">遡上時期の異なるサケ集団間での至適水温範囲の違い</div>
+    <div class="presentation-authors">阿部貴晃、北川貴士、<strong><u>牧口祐也</u></strong>、佐藤克文</div>
+    <div class="presentation-conference">平成28年度日本生態学会、平成28年5月</div>
+    <div class="presentation-type">ポスター発表（ポスター賞受賞）</div>
 </div>
 
 <div class="presentation-item">
@@ -300,7 +344,9 @@ draft: false
     <div class="presentation-conference">平成28年度日本水産学会春季大会、東京海洋大学、平成28年3月26-30日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
+{{< presentation-year year="2015" id="2015年" >}}
 <div class="presentation-item">
     <div class="presentation-title">カラフトマスの個体密度が雄の繁殖行動に与える影響</div>
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong>、大西美宇、小橋史明、小島隆人、市村政樹</div>
@@ -328,9 +374,9 @@ draft: false
     <div class="presentation-conference">平成27年度日本水産学会春季大会、東京海洋大学、平成27年3月27-31日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2014年
-
+{{< presentation-year year="2014" id="2014年" >}}
 <div class="presentation-item">
     <div class="presentation-title">サケ(Oncorhynchus keta)雄の精子節約と雌の体サイズの関係</div>
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong>、市村政樹、小島隆人</div>
@@ -379,9 +425,9 @@ draft: false
     <div class="presentation-conference">平成26年度日本水産学会春季大会、北海道大学、平成26年3月27-31日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2013年
-
+{{< presentation-year year="2013" id="2013年" >}}
 <div class="presentation-item">
     <div class="presentation-title">シロザケ雄は精子を節約するのか？-雌と雄の体サイズの関係について-</div>
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong>、北山武憲、根本武、市村政樹、小島隆人</div>
@@ -444,9 +490,9 @@ draft: false
     <div class="presentation-conference">平成25年度日本水産学会春季大会、東京海洋大学品川キャンパス、平成25年3月26-30日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2012年
-
+{{< presentation-year year="2012" id="2012年" >}}
 <div class="presentation-item">
     <div class="presentation-title">周波数解析を用いたﾆｼﾞﾏｽ心拍の日周変動</div>
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong>、小島隆人</div>
@@ -509,9 +555,9 @@ draft: false
     <div class="presentation-conference">平成23年度日本水産工学会、東京海洋大学品川キャンパス、平成24年11月05日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2011年
-
+{{< presentation-year year="2011" id="2011年" >}}
 <div class="presentation-item">
     <div class="presentation-title">ニジマス心電図波形解析による代謝推定の試み</div>
     <div class="presentation-authors">北山武憲、<strong><u>牧口祐也</u></strong>、小島隆人、石松惇</div>
@@ -553,9 +599,9 @@ draft: false
     <div class="presentation-conference">平成23年度日本水産学会春季大会、東京海洋大学品川キャンパス、平成23年3月27-31日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2010年
-
+{{< presentation-year year="2010" id="2010年" >}}
 <div class="presentation-item">
     <div class="presentation-title">豊平川の床止工改修がシロザケの遡上行動に及ぼす影響</div>
     <div class="presentation-authors">小西晃司、<strong><u>牧口祐也</u></strong>、坂下拓、新居久也、中尾勝哉、岡本康寿、津村憲、谷野賢二、上田宏</div>
@@ -576,9 +622,9 @@ draft: false
     <div class="presentation-conference">平成22年度日本水産学会春季大会、日本大学生物資源科学部　藤沢キャンパス、平成22年3月26-30日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2009年
-
+{{< presentation-year year="2009" id="2009年" >}}
 <div class="presentation-item">
     <div class="presentation-title">シロザケ産卵行動時における心停止およびその制御に関する研究</div>
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong>、市村政樹、永田鎮也、村田秀樹、小島隆人、上田宏</div>
@@ -606,9 +652,9 @@ draft: false
     <div class="presentation-conference">平成21年度日本水産学会春季大会、東京海洋大学　品川キャンパス、平成21年3月27-31日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2008年
-
+{{< presentation-year year="2008" id="2008年" >}}
 <div class="presentation-item">
     <div class="presentation-title">豊平川の床止工がシロザケの遡上行動に及ぼす影響</div>
     <div class="presentation-authors">今野義文、<strong><u>牧口祐也</u></strong>、坂下拓、新居久也、中尾勝哉、津村憲、谷野賢二、上田宏</div>
@@ -650,9 +696,9 @@ draft: false
     <div class="presentation-conference">平成20年度日本水産学会春季大会、東海大学　清水キャンパス、平成20年3月27-31日</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2007年
-
+{{< presentation-year year="2007" id="2007年" >}}
 <div class="presentation-item">
     <div class="presentation-title">標津川の蛇行復元がサケ科魚類親魚の遡上行動に与える影響</div>
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong>、上田宏</div>
@@ -701,9 +747,9 @@ draft: false
     <div class="presentation-conference">平成19年度日本水産学会大会、東京海洋大学　品川キャンパス、平成19年3月</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2006年
-
+{{< presentation-year year="2006" id="2006年" >}}
 <div class="presentation-item">
     <div class="presentation-title">バイオテレメトリー手法による標津川におけるシロザケの遡上行動</div>
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong>、新居久也、中尾勝哉、上田宏</div>
@@ -731,9 +777,9 @@ draft: false
     <div class="presentation-conference">北大-京大-琉大連携 フィールド科学シンポジウム、北海道大学、平成18年7月</div>
     <div class="presentation-type">ポスター発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2005年
-
+{{< presentation-year year="2005" id="2005年" >}}
 <div class="presentation-item">
     <div class="presentation-title">標津川の蛇行復元に伴うサケ科魚類の遡上行動の変化</div>
     <div class="presentation-authors"><strong><u>牧口祐也</u></strong>、新居久也、中尾勝哉、上田宏</div>
@@ -747,12 +793,11 @@ draft: false
     <div class="presentation-conference">魚の研究交流会2005、北海道立孵化場　本場（恵庭）、平成17年2月</div>
     <div class="presentation-type">ポスター発表</div>
 </div>
-
+{{< /presentation-year >}}
 
 ## 国際学会
 
-### 2014年
-
+{{< presentation-year year="2014" id="2014年-1" >}}
 <div class="presentation-item">
     <div class="presentation-title">Sperm economy in semelparous salmonid species, chum salmon</div>
     <div class="presentation-authors"><strong><u>Makiguchi, Y.</u></strong>, Ichimura, M., Kojima, T.</div>
@@ -773,9 +818,9 @@ draft: false
     <div class="presentation-conference">The 2nd Design Symposium on Conservation of Ecosystem(SEASTAR2000), 18-19 March 2014, Kyoto, Japan</div>
     <div class="presentation-type">ポスター発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2011年
-
+{{< presentation-year year="2011" id="2011年-1" >}}
 <div class="presentation-item">
     <div class="presentation-title">Physiological biotelemetry study on migratory behavior in salmon</div>
     <div class="presentation-authors"><strong><u>Makiguchi, Y.</u></strong></div>
@@ -789,9 +834,9 @@ draft: false
     <div class="presentation-conference">International Conference on Taiwan Salmon Environmental Education, 11-15 June 2011, Taipei, Taiwan</div>
     <div class="presentation-type">口頭発表(招待講演)</div>
 </div>
+{{< /presentation-year >}}
 
-### 2009年
-
+{{< presentation-year year="2009" id="2009年-1" >}}
 <div class="presentation-item">
     <div class="presentation-title">Biotelemetry study on movement and habitat use of Formosan landlocked salmon (Oncorhynchus masou formosanus) and masu salmon (O. masou)</div>
     <div class="presentation-authors"><strong><u>Makiguchi, Y.</u></strong>, Liao, L.Y., Nii, H., Nakao, K., Gwo, J.C., Huang, Y.S., Ueda, H.</div>
@@ -812,9 +857,9 @@ draft: false
     <div class="presentation-conference">XXXVIth International Union of Physiological Sciences (IUPS), July 27 – August1, 2009, Kyoto, Japan</div>
     <div class="presentation-type">口頭発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2008年
-
+{{< presentation-year year="2008" id="2008年-1" >}}
 <div class="presentation-item">
     <div class="presentation-title">Energy use and swimming behavior of pink salmon during upstream migration in the reconstructed segment of the Shibetsu River, Japan assessed by electromyogram (EMG) transmitter</div>
     <div class="presentation-authors"><strong><u>Makiguchi, Y.</u></strong>, Konno, Y., Nii, H., Nakao, K., Ueda, H.</div>
@@ -828,9 +873,9 @@ draft: false
     <div class="presentation-conference">3rd International Biologging Science Symposium 1-5 September, 2008, Pacific Grove, CA, USA</div>
     <div class="presentation-type">ポスター発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2007年
-
+{{< presentation-year year="2007" id="2007年-1" >}}
 <div class="presentation-item">
     <div class="presentation-title">Effects of river meander restoration on upstream migration of chum salmon in the Shibetsu River</div>
     <div class="presentation-authors"><strong><u>Makiguchi, Y.</u></strong>, Nii, H., Nakao, K., Ueda, H.</div>
@@ -851,18 +896,18 @@ draft: false
     <div class="presentation-conference">8th International Symposium on Reproductive Physiology of Fish (8th ISRPF 2007) 3-8 June, 2007, Saint-Malo, France</div>
     <div class="presentation-type">ポスター発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2006年
-
+{{< presentation-year year="2006" id="2006年-1" >}}
 <div class="presentation-item">
     <div class="presentation-title">Behavioral study on upstream migration of chum salmon in Shibetsu River</div>
     <div class="presentation-authors"><strong><u>Makiguchi, Y.</u></strong>, Nii, H., Nakao, K., Ueda,H.</div>
     <div class="presentation-conference">7th International Congress on the Biology of Fish 18-22 July, 2006, St John's, Newfoundland, Canada</div>
     <div class="presentation-type">ポスター発表</div>
 </div>
+{{< /presentation-year >}}
 
-### 2005年
-
+{{< presentation-year year="2005" id="2005年-1" >}}
 <div class="presentation-item">
     <div class="presentation-title">Upstream migration of adult chum and pink salmon in the Shibetsu River</div>
     <div class="presentation-authors"><strong><u>Makiguchi, Y.</u></strong>, Nii, H., Nakao, K., Ueda, H.</div>
@@ -876,4 +921,22 @@ draft: false
     <div class="presentation-conference">21st COE program：Marine Bio-Manipulation Frontier for Food Production Toward Advanced and Safe Use of Aquatic Organisms1st International Symposium, 26-27 February, 2005, Sapporo, Japan</div>
     <div class="presentation-type">ポスター発表</div>
 </div>
+{{< /presentation-year >}}
 
+<script>
+(() => {
+  function revealPresentation() {
+    if (!location.hash) return;
+    let id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    const target = document.getElementById(id);
+    const group = target && target.closest('.presentation-year');
+    if (group && !group.open) {
+      group.open = true;
+      target.scrollIntoView({ block: 'start' });
+    }
+  }
+  revealPresentation();
+  window.addEventListener('hashchange', revealPresentation);
+})();
+</script>
