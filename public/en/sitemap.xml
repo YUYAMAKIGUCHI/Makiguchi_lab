@@ -2,11 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://yuya-makiguchi.jp/news/2026-09-18-fish-behavior-book/</loc>
-    <lastmod>2026-09-18T00:00:00+00:00</lastmod>
-  </url><url>
     <loc>https://yuya-makiguchi.jp/categories/</loc>
-    <lastmod>2026-09-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-02T12:01:00+09:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="ja"
@@ -19,9 +16,21 @@
                 />
   </url><url>
     <loc>https://yuya-makiguchi.jp/news/</loc>
-    <lastmod>2026-09-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-02T12:01:00+09:00</lastmod>
   </url><url>
     <loc>https://yuya-makiguchi.jp/categories/%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B/</loc>
+    <lastmod>2026-12-02T12:01:00+09:00</lastmod>
+  </url><url>
+    <loc>https://yuya-makiguchi.jp/categories/%E5%AD%A6%E4%BC%9A%E7%99%BA%E8%A1%A8/</loc>
+    <lastmod>2026-12-02T12:01:00+09:00</lastmod>
+  </url><url>
+    <loc>https://yuya-makiguchi.jp/news/2026-12-02-salmon-science-meeting/</loc>
+    <lastmod>2026-12-02T12:01:00+09:00</lastmod>
+  </url><url>
+    <loc>https://yuya-makiguchi.jp/news/2026-12-02-masu-resource-invited-talk/</loc>
+    <lastmod>2026-12-02T12:00:00+09:00</lastmod>
+  </url><url>
+    <loc>https://yuya-makiguchi.jp/news/2026-09-18-fish-behavior-book/</loc>
     <lastmod>2026-09-18T00:00:00+00:00</lastmod>
   </url><url>
     <loc>https://yuya-makiguchi.jp/categories/%E8%A1%8C%E5%8B%95%E7%94%9F%E6%85%8B/</loc>
