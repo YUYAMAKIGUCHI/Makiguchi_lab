@@ -7,6 +7,27 @@ draft: false
 
 ## 国内学会
 
+<div class="presentation-item" id="salmon-science-2026">
+    <div class="presentation-title">シロザケ雌の加速度記録から雄の求愛と体サイズを推定する</div>
+    <div class="presentation-authors">発表者：<strong><u>牧口祐也</u></strong>（日本大学生物資源科学部）</div>
+    <div class="presentation-conference"><a href="https://salmon-science-society.jimdofree.com/">第19回サケ学研究会</a>、水産研究・教育機構 水産資源研究所 札幌庁舎、令和8年12月6日</div>
+    <div class="presentation-type">口頭発表（予定）</div>
+</div>
+
+<div class="presentation-item" id="salmon-science-2026-nagino">
+    <div class="presentation-title">放流を模したエンクロージャーにおけるサクラマス野生魚と半野生魚の代謝と成長</div>
+    <div class="presentation-authors">発表者：<strong>奈木野雄一</strong>（日本大学大学院生物資源科学研究科）</div>
+    <div class="presentation-conference"><a href="https://salmon-science-society.jimdofree.com/">第19回サケ学研究会</a>、水産研究・教育機構 水産資源研究所 札幌庁舎、令和8年12月6日</div>
+    <div class="presentation-type">口頭発表（予定）</div>
+</div>
+
+<div class="presentation-item" id="masu-resource-2026">
+    <div class="presentation-title">バイオロギングで読み解くサケ科魚類の行動生態</div>
+    <div class="presentation-authors"><strong><u>牧口祐也</u></strong>（日本大学生物資源科学部）</div>
+    <div class="presentation-conference">全国湖沼河川養殖研究会 令和8年度マス類資源研究部会研究報告会、東京海洋大学 品川キャンパス、令和8年12月3日</div>
+    <div class="presentation-type">招待講演（予定）</div>
+</div>
+
 <div class="presentation-item">
     <div class="presentation-title">シシャモの急性・慢性高水温耐性に関するゲノムワイド関連解析</div>
     <div class="presentation-authors">吉澤史織（日大院生物資源）、山田麗美（日大生物資源）、長谷川竜也（道栽水試）、岡田のぞみ（道中央水試）、<strong><u>牧口祐也</u></strong>（日大院生物資源）、澤山英太郎（日大院生物資源・日大生物資源）</div>
