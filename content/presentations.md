@@ -42,7 +42,7 @@ draft: false
 
 <div class="presentation-item" id="salmon-science-2026-nagino">
     <div class="presentation-title">放流を模したエンクロージャーにおけるサクラマス野生魚と半野生魚の代謝と成長</div>
-    <div class="presentation-authors">発表者：<strong>奈木野雄一</strong>（日本大学大学院生物資源科学研究科）</div>
+    <div class="presentation-authors">発表者：<strong>奈木野雄一</strong>（日本大学大学院生物資源科学研究科）、<strong><u>牧口祐也</u></strong>（日本大学生物資源科学部）</div>
     <div class="presentation-conference"><a href="https://salmon-science-society.jimdofree.com/">第19回サケ学研究会</a>、水産研究・教育機構 水産資源研究所 札幌庁舎、令和8年12月6日</div>
     <div class="presentation-type">口頭発表（予定）</div>
 </div>
