@@ -6,7 +6,7 @@ layout: "profile"
 profilePhoto: "/img/makiguchi-yuya.jpg"
 name: "牧口 祐也"
 nameEn: "Yuya Makiguchi"
-position: "日本大学生物資源科学部海洋生物資源科学科 准教授"
+position: "日本大学生物資源科学部海洋生物学科 准教授"
 email: "makiguchi.yuya@nihon-u.ac.jp"
 ---
 
@@ -26,7 +26,7 @@ email: "makiguchi.yuya@nihon-u.ac.jp"
 
 ## 職歴
 
-- 2022年4月 - 現在：日本大学生物資源科学部 海洋生物資源科学科 准教授
+- 2022年4月 - 現在：日本大学生物資源科学部 海洋生物学科 准教授
 - 2017年4月 - 2022年3月：日本大学生物資源科学部 海洋生物資源科学科 専任講師
 - 2015年8月 - 2016年8月：Great Lakes Institute for Environmental Research, University of Windsor, CANADA (Postdoctoral Fellow)
 - 2014年4月 - 2017年3月：日本大学生物資源科学部 海洋生物資源科学科 助教
@@ -53,7 +53,7 @@ email: "makiguchi.yuya@nihon-u.ac.jp"
 ## 社会活動・委員歴
 
 - 2026年度〜現在：サケ学研究会 幹事（道外地区）
-- 2019年 - 現在：日本バイオロギング研究会 幹事
+- 2010年 - 現在：日本バイオロギング研究会 幹事
 
 ## 研究キーワード
 
